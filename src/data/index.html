@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Control</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image.platformio.png">
+</head>
+<body>
+    <h1 id="board-title">ESP32 Control Panel</h1>
+
+    <details open>
+        <summary>System Monitoring</summary>
+        <div class="scroll-x">
+            <table id="monitoring-table">
+                <thead>
+                    <tr>
+                        <th>Resource</th>
+                        <th>Used</th>
+                        <th>Used %</th>
+                        <th>Available</th>
+                        <th>Available %</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </details>
+
+    <details open>
+        <summary>Environment Monitoring (BME680)</summary>
+        <table id="bme680-table">
+            <thead>
+                <tr>
+                    <th>Parameter</th>
+                    <th>Value</th>
+                    <th>Unit</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </details>
+
+    <details>
+        <summary>GPIO Pins</summary>
+        <div class="scroll-x">
+            <table id="pins-table">
+                <thead>
+                    <tr>
+                        <th>Pin</th>
+                        <th>Label</th>
+                        <th>Capabilities</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </details>
+
+    <details>
+        <summary>API Endpoints</summary>
+        <div class="scroll-x">
+            <table id="endpoints-table">
+                <thead>
+                    <tr>
+                        <th>Method</th>
+                        <th>Path</th>
+                        <th>Description</th>
+                        <th>Options</th>
+                        <th>Send</th>
+                        <th>Response</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </details>
+
+    <details>
+        <summary>README</summary>
+        <div id="readme-content" class="readme-content"></div>
+    </details>
+
+    <footer>
+        <img src="image.esp32.jpeg"     alt="ESP32">
+        <img src="image.waveshare.png"  alt="Waveshare">
+        <img src="image.espressif.png"  alt="Espressif">
+        <img src="image.platformio.png" alt="PlatformIO">
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
